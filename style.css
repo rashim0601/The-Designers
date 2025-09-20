@@ -1,0 +1,149 @@
+body {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Playfair Display', sans-serif;
+}
+
+h1, h2 {
+  font-family: 'Sacramento', serif;
+}
+
+.hero {
+  height: 100vh;
+  position: relative;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8));
+  overflow: hidden;
+}
+
+#bgCanvas {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+}
+
+.hero {
+  height: 100vh;
+  position: relative;
+  background: url("assets/bg2.gif") center/cover no-repeat;
+  overflow: hidden;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+}
+
+
+#about {
+  background-color: #ffd9c0;
+  color: #660000;
+  padding: 80px 0;
+  text-align: center;
+}
+
+#gallery {
+  position: relative;  /* required for pseudo-element overlay */
+  padding: 80px 0;
+  text-align: center;
+}
+
+#gallery {
+  background: linear-gradient(135deg, #fff4cc, #ffe6f0);
+  padding: 80px 0;
+  text-align: center;
+}
+@keyframes floatConfetti {
+  0% { background-position: 0 0; }
+  100% { background-position: 500px 500px; }
+}
+
+#gallery::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: url('assets/confetti.jpg') repeat;
+  opacity: 0.1;
+  pointer-events: none;
+  z-index: 0;
+  animation: floatConfetti 20s linear infinite;
+}
+
+.gallery-card {
+  position: relative;
+  z-index: 1;
+}
+
+#contact {
+  background-color: #fff8e7; /* soft cream background */
+  color: #660000;
+  padding: 80px 0;
+  text-align: center;
+}
+
+#countdown {
+  background-color: #fff8e7; /* soft cream background */
+  padding: 80px 0;
+  position: relative;
+  text-align: center;
+}
+
+#countdown h2 {
+  color: #800000; /* deep maroon heading */
+  margin-bottom: 20px;
+}
+
+#countdown p {
+  font-size: 1.2rem;
+  color: #4d0000;
+  margin-bottom: 20px;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.time-box {
+  background: #800000; /* deep maroon */
+  color: #ffd700; /* gold text */
+  padding: 20px 20px;
+  border-radius: 15px;
+  font-family: 'Poppins', sans-serif;
+  min-width: 90px;
+}
+
+.time-box span {
+  font-size: 2.5rem;
+  font-weight: 700;
+  display: block;
+}
+
+.time-box p {
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+#footer{
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+}
